@@ -1,0 +1,26 @@
+# Build output
+*.exe
+*.obj
+*.o
+*.pdb
+*.dll
+
+# .NET build artifacts (from earlier C# version)
+bin/
+obj/
+*.csproj
+*.cs
+*.sln
+
+# NuGet
+*.nupkg
+.nuget/
+
+# IDE
+.vs/
+.vscode/
+*.suo
+*.user
+
+# Claude
+.claude/
